@@ -1540,6 +1540,17 @@
     "mstn": ["--","--","--"]
   },
   {
+    "name": "ソンシ",
+    "year": 2021,
+    "hh": 161,
+    "wt": 516,
+    "bmi": 199.1,
+    "href": "https://www.jbis.or.jp/horse/0001384520/",
+    "sire": "Night Of Thunder",
+    "dsire": "Nayef",
+    "mstn": ["--","--","--"]
+  },
+  {
     "name": "Stronger",
     "year": 2016,
     "hh": 161,
@@ -7335,6 +7346,17 @@
     "sire": "Sunday Silence",
     "dsire": "Northern Taste",
     "mstn": ["--","TT","CC"]
+  },
+  {
+    "name": "Ombudsman",
+    "year": 2021,
+    "hh": 166,
+    "wt": 490,
+    "bmi": 177.9,
+    "href": "https://www.pedigreequery.com/ombudsman11",
+    "sire": "Night Of Thunder",
+    "dsire": "Dansili",
+    "mstn": ["--","--","CT"]
   },
   {
     "name": "バブルガムフェロー",
