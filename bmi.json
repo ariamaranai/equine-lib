@@ -6831,17 +6831,6 @@
     "mstn": ["--","--","--"]
   },
   {
-    "name": "American Pharoah",
-    "year": 2012,
-    "hh": 165,
-    "wt": 531,
-    "bmi": 195.1,
-    "href": "https://www.pedigreequery.com/american+pharoah",
-    "sire": "Pioneerof The Nile",
-    "dsire": "Yankee Gentleman",
-    "mstn": ["CT","--","--"]
-  },
-  {
     "name": "Martillo",
     "year": 2000,
     "hh": 165,
@@ -9622,6 +9611,17 @@
     "href": "https://www.jbis.or.jp/horse/0000287925/",
     "sire": "Devils Bag",
     "dsire": "Caerleon",
+    "mstn": ["CT","--","--"]
+  },
+  {
+    "name": "American Pharoah",
+    "year": 2012,
+    "hh": 168,
+    "wt": 531,
+    "bmi": 188.1,
+    "href": "https://www.pedigreequery.com/american+pharoah",
+    "sire": "Pioneerof The Nile",
+    "dsire": "Yankee Gentleman",
     "mstn": ["CT","--","--"]
   },
   {
