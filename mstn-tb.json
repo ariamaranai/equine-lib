@@ -7141,6 +7141,40 @@
   ],
   [
     {
+      "name": "スペルキャスター",
+      "year": 2020,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0001319568/",
+      "mstn": "CC"
+    },
+    {
+      "name": "ロードカナロア",
+      "year": 2008,
+      "cnty": "JPN",
+      "sex": "S",
+      "href": "https://www.jbis.or.jp/horse/0001089850/",
+      "mstn": "CC"
+    },
+    {
+      "name": "スペルバインド",
+      "year": 2005,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0000890014/",
+      "mstn": ""
+    },
+    {
+      "name": "ゴールドアリュール",
+      "year": 1999,
+      "cnty": "JPN",
+      "sex": "S",
+      "href": "https://www.jbis.or.jp/horse/0000619768/",
+      "mstn": "CT"
+    }
+  ],
+  [
+    {
       "name": "トリフィス",
       "year": 2020,
       "cnty": "JPN",
