@@ -624,7 +624,7 @@
     "href": "https://www.pedigreequery.com/raintrap",
     "sire": "Rainbow Quest",
     "dsire": "Roberto",
-    "mstn": ["--","--","TT"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "ダンスディレクター",
@@ -1647,7 +1647,7 @@
     "href": "https://www.pedigreequery.com/brians+time",
     "sire": "Roberto",
     "dsire": "Graustark",
-    "mstn": ["--","TT","--"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "Poseidon Adventure",
@@ -3374,7 +3374,7 @@
     "href": "https://www.pedigreequery.com/risk+and+reward",
     "sire": "Kris S",
     "dsire": "Farma Way",
-    "mstn": ["--","TT","--"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "Swagger Jack",
@@ -6883,7 +6883,7 @@
     "href": "https://www.pedigreequery.com/tillerman",
     "sire": "In The Wings",
     "dsire": "Roberto",
-    "mstn": ["--","--","TT"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "Admiral Agrippa",
@@ -8577,7 +8577,7 @@
     "href": "https://www.jbis.or.jp/horse/0000700008/",
     "sire": "Kris S",
     "dsire": "Gold Meridian",
-    "mstn": ["TT","TT","--"]
+    "mstn": ["TT","--","--"]
   },
   {
     "name": "Churchill",
@@ -9061,7 +9061,7 @@
     "href": "https://www.pedigreequery.com/hurry+to+market",
     "sire": "To Market",
     "dsire": "Princequillo",
-    "mstn": ["--","--","TT"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "Painting Freedom",
@@ -9886,7 +9886,7 @@
     "href": "https://www.pedigreequery.com/secretariat",
     "sire": "Bold Ruler",
     "dsire": "Princequillo",
-    "mstn": ["CT","--","TT"]
+    "mstn": ["CT","--","--"]
   },
   {
     "name": "Spy Song",
@@ -9974,7 +9974,7 @@
     "href": "https://www.pedigreequery.com/born+to+jazz",
     "sire": "Kingmambo",
     "dsire": "Kris S",
-    "mstn": ["CT","CC","TT"]
+    "mstn": ["CT","CC","--"]
   },
   {
     "name": "Vancouver",
@@ -11382,7 +11382,7 @@
     "href": "https://www.pedigreequery.com/rock+hard+ten",
     "sire": "Kris S",
     "dsire": "Mr Prospector",
-    "mstn": ["--","TT","CC"]
+    "mstn": ["--","--","CC"]
   },
   {
     "name": "Tencendur",
@@ -11679,7 +11679,7 @@
     "href": "https://www.pedigreequery.com/incredibullmrbiggs",
     "sire": "Holy Bull",
     "dsire": "Kris S",
-    "mstn": ["--","--","TT"]
+    "mstn": ["--","--","--"]
   },
   {
     "name": "Roanoke",

@@ -31174,7 +31174,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
+      "mstn": ""
     }
   ],
   [
@@ -41340,7 +41340,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
+      "mstn": ""
     }
   ],
   [
@@ -43652,7 +43652,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
+      "mstn": ""
     }
   ],
   [
@@ -45676,7 +45676,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
+      "mstn": ""
     },
     {
       "name": "Aurora",
@@ -46288,7 +46288,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/roberto",
-      "mstn": "TT"
+      "mstn": ""
     },
     {
       "name": "Arabia",
@@ -46542,7 +46542,7 @@
       "cnty": "IRE",
       "sex": "S",
       "href": "https://www.pedigreequery.com/princequillo",
-      "mstn": "TT"
+      "mstn": ""
     }
   ],
   [
@@ -57984,7 +57984,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
+      "mstn": ""
     },
     {
       "name": "Tee Kay",
@@ -58345,40 +58345,6 @@
   ],
   [
     {
-      "name": "Kris S",
-      "year": 1977,
-      "cnty": "USA",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/kris+s",
-      "mstn": "TT"
-    },
-    {
-      "name": "Roberto",
-      "year": 1969,
-      "cnty": "USA",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/roberto",
-      "mstn": "TT"
-    },
-    {
-      "name": "Sharp Queen",
-      "year": 1965,
-      "cnty": "USA",
-      "sex": "F",
-      "href": "https://www.pedigreequery.com/sharp+queen",
-      "mstn": ""
-    },
-    {
-      "name": "Princequillo",
-      "year": 1940,
-      "cnty": "IRE",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/princequillo",
-      "mstn": "TT"
-    }
-  ],
-  [
-    {
       "name": "Shirley Heights",
       "year": 1975,
       "cnty": "GB",
@@ -58413,40 +58379,6 @@
   ],
   [
     {
-      "name": "Roberto",
-      "year": 1969,
-      "cnty": "USA",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/roberto",
-      "mstn": "TT"
-    },
-    {
-      "name": "Hail To Reason",
-      "year": 1958,
-      "cnty": "USA",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/hail+to+reason",
-      "mstn": ""
-    },
-    {
-      "name": "Bramalea",
-      "year": 1959,
-      "cnty": "USA",
-      "sex": "F",
-      "href": "https://www.pedigreequery.com/bramalea",
-      "mstn": ""
-    },
-    {
-      "name": "Nashua",
-      "year": 1952,
-      "cnty": "USA",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/nashua",
-      "mstn": ""
-    }
-  ],
-  [
-    {
       "name": "Little Heaven",
       "year": 1942,
       "cnty": "GB",
@@ -58476,40 +58408,6 @@
       "cnty": "GB",
       "sex": "S",
       "href": "https://www.pedigreequery.com/portlaw",
-      "mstn": ""
-    }
-  ],
-  [
-    {
-      "name": "Princequillo",
-      "year": 1940,
-      "cnty": "IRE",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/princequillo",
-      "mstn": "TT"
-    },
-    {
-      "name": "Prince Rose",
-      "year": 1928,
-      "cnty": "GB",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/prince+rose",
-      "mstn": ""
-    },
-    {
-      "name": "Cosquilla",
-      "year": 1933,
-      "cnty": "GB",
-      "sex": "F",
-      "href": "https://www.pedigreequery.com/cosquilla",
-      "mstn": ""
-    },
-    {
-      "name": "Papyrus",
-      "year": 1920,
-      "cnty": "GB",
-      "sex": "S",
-      "href": "https://www.pedigreequery.com/papyrus",
       "mstn": ""
     }
   ],
