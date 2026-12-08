@@ -1565,6 +1565,40 @@
   ],
   [
     {
+      "name": "ラグーンドリーム",
+      "year": 2024,
+      "cnty": "JPN",
+      "sex": "M",
+      "href": "https://www.jbis.or.jp/horse/0001388387/",
+      "mstn": "CC"
+    },
+    {
+      "name": "ホッコータルマエ",
+      "year": 2009,
+      "cnty": "JPN",
+      "sex": "S",
+      "href": "https://www.jbis.or.jp/horse/0001107477/",
+      "mstn": "CC"
+    },
+    {
+      "name": "ルミアージュ",
+      "year": 2010,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0001120550/",
+      "mstn": ""
+    },
+    {
+      "name": "ハーツクライ",
+      "year": 2001,
+      "cnty": "JPN",
+      "sex": "S",
+      "href": "https://www.jbis.or.jp/horse/0000722158/",
+      "mstn": "CT"
+    }
+  ],
+  [
+    {
       "name": "ラパティシエール",
       "year": 2024,
       "cnty": "JPN",
@@ -5334,6 +5368,40 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/orpen2",
+      "mstn": ""
+    }
+  ],
+  [
+    {
+      "name": "マーゴットゲイン",
+      "year": 2022,
+      "cnty": "JPN",
+      "sex": "M",
+      "href": "https://www.jbis.or.jp/horse/0001358526/",
+      "mstn": "CC"
+    },
+    {
+      "name": "Mind Your Biscuits",
+      "year": 2013,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/mind+your+biscuits",
+      "mstn": ""
+    },
+    {
+      "name": "プリエンプト",
+      "year": 2014,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0001190009/",
+      "mstn": ""
+    },
+    {
+      "name": "ステイゴールド",
+      "year": 1994,
+      "cnty": "JPN",
+      "sex": "S",
+      "href": "https://www.jbis.or.jp/horse/0000286968/",
       "mstn": ""
     }
   ],
