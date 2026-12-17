@@ -4730,6 +4730,17 @@
     "mstn": ["--","--","--"]
   },
   {
+    "name": "スマートファルコン",
+    "year": 2005,
+    "hh": 164,
+    "wt": 506,
+    "bmi": 187.4,
+    "href": "https://www.jbis.or.jp/horse/0000881793/",
+    "sire": "ゴールドアリュール",
+    "dsire": "Mississipian",
+    "mstn": ["--","CT","--"]
+  },
+  {
     "name": "トウショウボーイ",
     "year": 1973,
     "hh": 164,
@@ -6334,17 +6345,6 @@
     "sire": "Invincible Spirit",
     "dsire": "Seeking The Gold",
     "mstn": ["--","--","CC"]
-  },
-  {
-    "name": "スマートファルコン",
-    "year": 2005,
-    "hh": 165,
-    "wt": 506,
-    "bmi": 185.9,
-    "href": "https://www.jbis.or.jp/horse/0000881793/",
-    "sire": "ゴールドアリュール",
-    "dsire": "Mississipian",
-    "mstn": ["--","CT","--"]
   },
   {
     "name": "Joshua Tree",
