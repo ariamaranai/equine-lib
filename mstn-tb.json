@@ -106,8 +106,42 @@
       "name": "-",
       "year": 2025,
       "cnty": "JPN",
+      "sex": "M",
+      "href": "https://www.jbis.or.jp/horse/0001415551/",
+      "mstn": "CC"
+    },
+    {
+      "name": "Mastery",
+      "year": 2014,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/mastery10",
+      "mstn": "CT"
+    },
+    {
+      "name": "Ava Malone",
+      "year": 2016,
+      "cnty": "USA",
       "sex": "F",
-      "href": "",
+      "href": "https://www.pedigreequery.com/ava+malone",
+      "mstn": ""
+    },
+    {
+      "name": "Curlin",
+      "year": 2004,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/curlin",
+      "mstn": ""
+    }
+  ],
+  [
+    {
+      "name": "-",
+      "year": 2025,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0001421743/",
       "mstn": "CC"
     },
     {
@@ -303,6 +337,40 @@
       "sex": "S",
       "href": "https://www.jbis.or.jp/horse/0000901749/",
       "mstn": "CT"
+    }
+  ],
+  [
+    {
+      "name": "-",
+      "year": 2025,
+      "cnty": "JPN",
+      "sex": "M",
+      "href": "https://www.jbis.or.jp/horse/0001413452/",
+      "mstn": "CC"
+    },
+    {
+      "name": "Mastery",
+      "year": 2014,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/mastery10",
+      "mstn": "CT"
+    },
+    {
+      "name": "ニーズヘッグ",
+      "year": 2017,
+      "cnty": "JPN",
+      "sex": "F",
+      "href": "https://www.jbis.or.jp/horse/0001232072/",
+      "mstn": ""
+    },
+    {
+      "name": "Henny Hughes",
+      "year": 2003,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/henny+hughes",
+      "mstn": "CC"
     }
   ],
   [
@@ -19360,7 +19428,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/mastery10",
-      "mstn": ""
+      "mstn": "CT"
     },
     {
       "name": "ブエラプーラ",
@@ -19428,7 +19496,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/mastery10",
-      "mstn": ""
+      "mstn": "CT"
     },
     {
       "name": "ポポラリタ",
@@ -19716,6 +19784,40 @@
       "cnty": "AUS",
       "sex": "S",
       "href": "https://www.pedigreequery.com/i+am+invincible",
+      "mstn": ""
+    }
+  ],
+  [
+    {
+      "name": "Mastery",
+      "year": 2014,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/mastery10",
+      "mstn": "CT"
+    },
+    {
+      "name": "Candy Ride",
+      "year": 1999,
+      "cnty": "ARG",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/candy+ride",
+      "mstn": ""
+    },
+    {
+      "name": "Steady Course",
+      "year": 2001,
+      "cnty": "USA",
+      "sex": "F",
+      "href": "http://pedigreequery.com/steady+course",
+      "mstn": ""
+    },
+    {
+      "name": "Old Trieste",
+      "year": 1995,
+      "cnty": "USA",
+      "sex": "S",
+      "href": "https://www.pedigreequery.com/old+trieste",
       "mstn": ""
     }
   ],
@@ -47410,7 +47512,7 @@
       "cnty": "USA",
       "sex": "S",
       "href": "https://www.pedigreequery.com/mastery10",
-      "mstn": ""
+      "mstn": "CT"
     },
     {
       "name": "ヴィオラ",
